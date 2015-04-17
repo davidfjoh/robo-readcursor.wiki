@@ -9,17 +9,17 @@ import pyrobot
 robot = pyrobot.Robot()  
 
 def waitForColor(location, color):  
-    trys = 0  
-    while robot.get_pixel(x = location[0], y = location[1]) != color:  
-        robot.sleep(.2)  
-        trys = trys + 1  
-        if trys > 100:  
-            print "Wait for Color timeout:"  
-            print "Looking For ", location, color   
-            print "found ", location, robot.get_pixel(x = location[0], y = location[1])  
-            trys = 0  
+'    trys = 0  
+'    while robot.get_pixel(x = location[0], y = location[1]) != color:  
+'        robot.sleep(.2)  
+'        trys = trys + 1  
+'        if trys > 100:  
+'            print "Wait for Color timeout:"  
+'            print "Looking For ", location, color   
+'            print "found ", location, robot.get_pixel(x = location[0], y = location[1])  
+'            trys = 0  
   
-  robot.move_and_click(200, 95,'Left')  # press some button  
+  robot.move_and_click(200, 95,'Left')  # press some button'  
   waitForColor((796, 328),(204, 204, 153))  # wait for new screen that results from the button press  
 
 However it can be tedious to find the exact position and color of some unique pixel on the screen the indicates the new screen is displayed, and it can be tedious to find the location of the button to begin with.
