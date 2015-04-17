@@ -9,7 +9,7 @@ import pyrobot
 robot = pyrobot.Robot()  
 
 def waitForColor(location, color):  
-'    trys = 0  
+'    'trys = 0  
 '    while robot.get_pixel(x = location[0], y = location[1]) != color:  
 '        robot.sleep(.2)  
 '        trys = trys + 1  
